@@ -1,0 +1,12 @@
+{
+  "files": [
+    "400.html",
+    "404.html",
+    "406-unsupported-browser.html",
+    "422.html",
+    "500.html",
+    "icon.png",
+    "icon.svg",
+    "robots.txt"
+  ]
+}

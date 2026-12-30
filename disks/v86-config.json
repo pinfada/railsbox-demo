@@ -1,0 +1,21 @@
+{
+  "name": "demo",
+  "baseName": "base-3.3-r2",
+  "kernel": "https://pinfada.github.io/railsbox-assets/base-3.3-r2/base-3.3-r2-vmlinuz",
+  "initrd": "https://pinfada.github.io/railsbox-assets/base-3.3-r2/base-3.3-r2-initrd",
+  "disk": "https://pinfada.github.io/railsbox-assets/base-3.3-r2/base-3.3-r2.ext2.zst",
+  "diskSize": 1790967808,
+  "appDisk": "disks/demo-app-d93d9f469a28.ext2.zst",
+  "appDiskSize": 536870912,
+  "cmdline": "root=/dev/sda rw console=ttyS0 init=/opt/rib/guest-init.sh net.ifnames=0 quiet loglevel=4",
+  "memoryMb": 1024,
+  "mountPath": "/railsbox-demo/app",
+  "database": "sqlite3",
+  "builtAt": "2026-12-30T18:22:25Z",
+  "diskChunkSize": 4194304,
+  "appDiskChunkSize": 4194304,
+  "state": "disks/demo-split-state-c563657c3443.bin.gz",
+  "stateFor": "2026-12-30T18:22:25Z",
+  "stateForAppDiskSha256": "d93d9f469a280de44036eb8a3b64fa6d0732cb29e6a86c2b6529e340319d47a7",
+  "appDiskSha256": "d93d9f469a280de44036eb8a3b64fa6d0732cb29e6a86c2b6529e340319d47a7"
+}
